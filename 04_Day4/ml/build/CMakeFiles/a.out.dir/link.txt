@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/a.out.dir/Main.c.o -o a.out  -Wl,-rpath,/home/bhavith/Bhavith/Development/advance_cpp/Day4/ml/build liblist.so 

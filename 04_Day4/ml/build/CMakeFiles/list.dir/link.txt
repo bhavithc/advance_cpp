@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -shared -Wl,-soname,liblist.so -o liblist.so CMakeFiles/list.dir/List.cpp.o 

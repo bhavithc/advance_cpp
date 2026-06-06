@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/a.out.dir/main.c.o -o a.out  -Wl,-rpath,/home/bhavith/Bhavith/Development/advance_cpp/Day8/build libcalc.so 
